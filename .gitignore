@@ -1,0 +1,15 @@
+@"
+# Ignorar executáveis e pastas de compilação
+bin/
+*.exe
+*.o
+*.out
+
+# Ignorar arquivos temporários
+*.tmp
+*.temp
+
+# Ignorar sistemas específicos
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath ".gitignore" -Encoding UTF8
